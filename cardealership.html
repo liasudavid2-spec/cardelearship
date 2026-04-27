@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Car Dealership</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+header{
+    background:linear-gradient(90deg,#1e3c72,#2a5298);
+    padding:15px 50px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.left-section{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.logo img{
+    width:70px;
+    height:auto;
+}
+
+form{
+    display:flex;
+}
+
+input[type="search"]{
+    padding:8px 15px;
+    border:none;
+    width:250px;
+    border-radius:20px 0 0 20px;
+    outline:none;
+}
+
+form button{
+    background:yellow;
+    border:none;
+    padding:8px 15px;
+    border-radius:0 20px 20px 0;
+    cursor:pointer;
+}
+
+ul{
+    list-style:none;
+    display:flex;
+    align-items:center;
+}
+
+ul li{
+    margin-left:20px;
+}
+
+ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+ul li a:hover{
+    color:yellow;
+}
+
+.herobox{
+    position:relative;
+    height:90vh;
+    background:linear-gradient(to right,#000428,#004e92);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 80px;
+    color:white;
+    overflow:hidden;
+}
+
+.car-images{
+    position:relative;
+    width:50%;
+    display:flex;
+    align-items:center;
+}
+
+.car-main{
+    width:600px;
+    position:relative;
+    z-index:2;
+}
+
+.car-blur{
+    width:600px;
+    position:absolute;
+    top:50px;
+    left:120px;
+    filter:blur(8px);
+    opacity:0.35;
+    z-index:1;
+}
+
+.herotext{
+    max-width:500px;
+}
+
+.herotext h1{
+    margin-bottom:20px;
+    font-size:36px;
+}
+
+.herotext p{
+    margin-bottom:25px;
+    line-height:1.6;
+}
+
+.herotext button{
+    background:white;
+    color:black;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.herotext button:hover{
+    background:yellow;
+}
+.car-cat{
+    margin-top: 20px;
+    width: 100%;
+}
+.car-cat .car-box{
+    width: 100%;
+    height: 400px;
+    margin-left: 3%;
+    background-color: white
+}
+.cat-box{
+    width: 100%;
+    height: 90%;
+    margin-left: 3%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+.cat-box:nth-child(1){
+    background-image: url("benz.jpeg")
+     
+}
+.cards-box{
+    width: 100%;
+    height: 220%;
+    background-color: white;
+    border-radius: 10px;
+} 
+.cards-move{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    animation: moveleft 10s linear infinite alternate;
+    animation-duration: 2s;
+    align-items: center;
+    justify-content: space-between;
+}
+.cards-move:hover{
+    animation-play-state: paused;
+}
+.cards-box img{
+    width: 190px;
+    height: 150px;
+
+}
+.card-box p{
+    font-size: 1.1em;
+    text-align: center;
+    border: 1px solid rgb(35, 112, 225);
+    color: rgb(35, 112, 225));
+    font-weight: bold;
+
+}
+.cards-box button{
+    background-color: (rgb(35, 112, 225));
+    color: white;
+    text-align: center;
+    font-weight: normal;
+    font-size: 1.1em;
+    width: 100%;
+    border: 0px;
+
+}
+@keyframes moveleft{
+    from{
+       transform: translateX(0);
+    }
+    to{
+        transform: translateX(-50%);
+    }
+    
+}
+.card.move{
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="left-section">
+
+    <div class="logo">
+        <img src="audi.png" alt="Car Logo">
+    </div>
+
+    <form>
+        <input type="search" placeholder="Enter Car Name">
+        <button type="submit">
+            <i class="fa fa-search"></i>
+        </button>
+    </form>
+
+</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="all_cars.html">All Cars</a></li>
+<li><a href="aboutus.html">About Us</a></li>
+<li><a href="testimonial.html">Testimonials</a></li>
+<li><a href="login.html">Login</a></li>
+<li><a href="signup.html">Signup</a></li>
+<li style="color:white;">User</li>
+</ul>
+
+</header>
+
+<section class="herobox">
+
+<div class="car-images">
+    <img src="banner_img19.png" class="car-main">
+    <img src="banner_img5.png" class="car-blur">
+</div>
+
+<div class="herotext">
+    <h1>Get Your Dream CAR ON OUR WEBSITE!!</h1>
+    <p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+    Commodi aspernatur illum atque vitae consequatur libero dicta.
+    </p>
+    <button>Check Cars →</button>
+</div>
+
+</section>
+<section class="car-cat">
+    <div class="cat-box">
+        <h2>Car Category Name</h2>
+        <div class="card-box">
+        <div class="cards-move">
+        <div class="cards">
+            <img src="mercedes_2025.jpeg" class="car-img">
+            <p class="Price">&#8358;50,000,000</p>
+            <button>Add to cart</button>
+        </div>
+         <div class="cards">
+            <img src="sedan_12m.jpeg" class="car-img">
+            <p class="Price">&#8358;12,000,000</p>
+            <button>Add to cart</button>
+        </div>
+         <div class="cards">
+            <img src="mercedes_12m.jpeg" class="car-img">
+            <p class="Price">&#835;10,000,000</p>
+            <button>Add to cart</button>
+         </div>
+         <div class="cards">
+            <img src="honda_suv.jpeg" class="car-img">
+            <p class="Price">&#835;10,000,000</p>
+            <button>Add to cart</button>
+         </div>
+         <div class="cards">
+            <img src="jeep_car_60m.jpeg" class="car-img">
+            <p class="Price">&#835;10,000,000</p>
+            <button>Add to cart</button>
+         </div>
+         <div class="cards">
+            <img src="" class="car-img">
+            <p class="Price">&#835;10,000,000</p>
+            <button>Add to cart</button>
+         </div>
+        </div>
+        </div>
+<section>
+<section>
+</body>
+</html>
